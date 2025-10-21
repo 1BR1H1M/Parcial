@@ -1,83 +1,107 @@
-/* Variables CSS para los colores principales */
+
 :root {
-    --bs-primary-blue: #1e3a8a; /* Azul oscuro del header y botones principales */
-    --bs-secondary-blue: #0d6efd; /* Azul de los links sociales, h1 Labsky, y botones */
-    --bs-text-dark: #343a40; /* Color del texto del nav y Labsky */
+    --bs-primary-blue: #1e3a8a; 
+    --bs-secondary-blue: #0d6efd; 
+    --bs-text-dark: #343a40; 
 }
 
-/* Sobrescribir colores de Bootstrap para que coincidan con la imagen */
+
 .bg-primary { background-color: var(--bs-primary-blue) !important; }
+
+
 .text-primary { color: var(--bs-secondary-blue) !important; } 
+
+
 .btn-primary { 
     background-color: var(--bs-secondary-blue) !important; 
     border-color: var(--bs-secondary-blue) !important;
 }
+
+
 .btn-outline-primary {
     color: var(--bs-secondary-blue) !important;
     border-color: var(--bs-secondary-blue) !important;
 }
+
+
 .btn-outline-primary:hover {
     background-color: var(--bs-secondary-blue) !important;
     color: #fff !important;
 }
-/* Asegura que el texto oscuro del nav no sea sobrescrito si hay una clase general de texto */
+
+
 .text-dark-custom {
     color: var(--bs-text-dark) !important;
 }
 
-/* Estilos específicos para la barra superior */
+
 .top-bar-info .list-inline-item {
-    font-size: 0.875rem; /* Tamaño de fuente más pequeño para la info */
+    font-size: 0.875rem;
 }
+
+
 .top-bar-info .list-inline-item i {
     font-size: 0.95rem;
 }
 
-/* Estilos para la barra de navegación */
+
 .navbar-brand h1 {
     font-weight: 700;
     margin-bottom: 0;
-    line-height: 1; /* Para ajustar el espacio con los bordes del h1 */
+    line-height: 1;
 }
+
+
 .navbar-nav .nav-link {
     padding-left: 1rem;
     padding-right: 1rem;
-    color: var(--bs-text-dark); /* Color del texto del nav */
+    color: var(--bs-text-dark);
     font-weight: 500;
 }
+
+
 .navbar-nav .nav-link.active,
 .navbar-nav .nav-link:hover {
-    color: var(--bs-secondary-blue); /* Color azul para activo/hover */
+    color: var(--bs-secondary-blue);
 }
+
+
 .dropdown-menu {
     border: none;
     box-shadow: 0 0.5rem 1rem rgba(0,0,0,.15);
 }
+
+
 .dropdown-item {
     color: var(--bs-text-dark);
 }
+
+
 .dropdown-item:hover {
     color: var(--bs-secondary-blue);
     background-color: #f8f9fa;
 }
 
-/* Estilos para los botones de contacto en el nav */
+
 .navbar .btn {
-    border-radius: 50px; /* Botones pill */
+    border-radius: 50px;
     font-size: 0.9rem;
-    padding: 0.5rem 1.25rem; /* Ajustar padding de los botones */
+    padding: 0.5rem 1.25rem;
 }
+
+
 .navbar .btn i {
     font-size: 0.8rem;
 }
 
-/* Ajustes para pantallas pequeñas */
+
+
 @media (max-width: 991.98px) {
     .navbar .d-lg-flex {
-        display: none !important; /* Ocultar botones de Call/Mail en móviles */
+        display: none !important;
     }
     .navbar-nav {
-        text-align: center; /* Centrar links en móvil */
+        text-align: center;
     }
     .navbar-nav .nav-link {
         padding-left: 0.5rem;
@@ -103,31 +127,31 @@
     }
 }
 
+
 .carousel-item img {
-    height: 400px;           /* o el valor que prefieras: 350px, 300px, etc. */
-    object-fit: cover;       /* mantiene proporción y rellena el espacio */
-    object-position: center; /* centra la parte visible */
+    height: 400px;
+    object-fit: cover;
+    object-position: center;
 }
 
-/* ---------- Carrusel: altura consistente y responsive ---------- */
+
 .hero-section .carousel-inner,
 .hero-section .carousel-item {
-  /* asegura que el contenedor defina la altura */
-  height: 650px;           /* valor base para escritorio (ajústalo si quieres) */
+  height: 650px;           
 }
 
-/* Imagen dentro del carousel: ocupa todo el contenedor sin deformarse */
+
 .hero-section .carousel-item .carousel-img,
 .hero-section .carousel-item img,
 .hero-section .carousel-item svg {
   width: 100%;
   height: 100%;
   display: block;
-  object-fit: cover;        /* rellena y recorta sin deformar */
-  object-position: center;  /* centra la zona visible (ajusta si quieres) */
+  object-fit: cover;
+  object-position: center;
 }
 
-/* Ajustes por puntos de ruptura (responsive) */
+
 @media (min-width: 1400px) {
   .hero-section .carousel-item { height: 650px; } /* pantallas muy grandes */
 }
@@ -140,15 +164,13 @@
 @media (max-width: 767px) {
   .hero-section .carousel-item { height: 260px; } /* móviles */
   .hero-section .carousel-caption { 
-    bottom: 15%;            /* sube el texto para que no quede perdido */
+    bottom: 15%;
   }
 }
 
-/* si quieres enfocar la imagen más arriba (por ejemplo para que no corte la cara): */
-/* .hero-section .carousel-item img { object-position: 50% 35%; } */
 
 .carousel-caption {
-  background: rgba(0, 0, 0, 0.4); /* oscurece la imagen ligeramente */
+  background: rgba(0, 0, 0, 0.4);
   display: flex;
 }
 
